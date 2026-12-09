@@ -3,7 +3,7 @@ Custom WordPress plugins. One folder per plugin, each with its own README and re
 
 | Plugin | Version | Get it | What it does |
 |---|---|---|---|
-| [Quiet Update Emails](https://github.com/Advanced-Micro-Technologies/Quiet-Update-Emails) | 3.0.2 | [WordPress.org](https://wordpress.org/plugins/quiet-update-emails/) or [ZIP](https://github.com/Advanced-Micro-Technologies/Quiet-Update-Emails/raw/main/quiet-update-emails.zip) | Silences routine automatic update emails, keeps the failure alerts, and logs every core, plugin and theme update. Has a settings screen, recipient override, subject tags, Site Health entry and multisite support. |
+| [Quiet Update Emails](https://github.com/Advanced-Micro-Technologies/Quiet-Update-Emails) | 3.1.0 | [WordPress.org](https://wordpress.org/plugins/quiet-update-emails/) or [ZIP](https://github.com/Advanced-Micro-Technologies/Quiet-Update-Emails/raw/main/quiet-update-emails.zip) | Silences routine automatic update emails, keeps the failure alerts, and logs every core, plugin and theme update. Has a settings screen, recipient override, subject tags, Site Health entry and multisite support. |
 
 **Quiet Update Emails now has its own repository: [Advanced-Micro-Technologies/Quiet-Update-Emails](https://github.com/Advanced-Micro-Technologies/Quiet-Update-Emails).** Its full history came with it. Development, issues and releases happen there from now on; the `quiet-update-emails/` folder here is a frozen copy of 3.0.1 and will not be updated.
 
